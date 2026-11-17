@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Дозвіл камери (потрібен для доступу до спалаху на частині пристроїв) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Спалах не обовʼязковий, щоб застосунок можна було встановити і на планшети без нього -->
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+</manifest>
